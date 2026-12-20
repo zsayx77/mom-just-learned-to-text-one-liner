@@ -6,8 +6,8 @@ Writes the one-line text message to /output/entry.txt.
 import os
 
 TEXT = (
-    "Book club cancelled girls, Brenda's husband found the texts!! "
-    "Sorry wrong group. Hi kids! Dinner Sunday? Love Mom"
+    "GIRLS book club cancelled, Brenda's husband found the texts!! "
+    "Oops wrong group. Hi kids! Dinner Sunday? Love, Mom"
 )
 
 
